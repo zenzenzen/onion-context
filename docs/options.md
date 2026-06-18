@@ -85,3 +85,10 @@ skill**, with Codex-local naming as the default when a repo already treats
 
 This recommendation keeps domain language clean while still allowing the skill
 to operate in paper-native workspaces.
+
+## Sources
+
+- `docs/findings/icm-paper-findings.md` - paper-native naming and local conflict.
+- `docs/adr/0001-codex-local-icm-naming.md` - accepted naming decision.
+- User confirmation - `onion-context` uses Codex-local naming while the skill
+  remains dual-mode.

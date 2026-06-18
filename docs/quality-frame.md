@@ -32,6 +32,7 @@ source files, and avoid whole-repository context loading.
 | Portability | Folder can be copied, versioned, and diffed. | Required state lives in an undeclared server, database, or tool UI. |
 | Source Integrity | Repeated output edits become source-level fixes. | Humans patch the same output defect on every run. |
 | Token Discipline | Routing files lead to exact context, references, and artifacts. | Agents read broad folders because the project lacks a path map. |
+| Attribution | Origin and adaptation posture are documented. | Inspired work appears unattributed or official when it is not. |
 
 ## Stage Contract Template
 
@@ -87,3 +88,9 @@ A minimal ICM workspace needs:
 - A review gate between stages.
 
 Anything less is probably just a prompt folder, not an ICM workspace.
+
+## Sources
+
+- `docs/origin.md` - attribution and adaptation posture.
+- `docs/provenance.md` - source-tracking convention.
+- `docs/findings/icm-paper-findings.md` - paper-backed quality implications.

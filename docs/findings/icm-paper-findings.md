@@ -102,3 +102,8 @@ The `icm` skill should:
 - Treat external ICM repositories as implementation examples, not canon.
 - Detect existing repository naming conventions before choosing `CONTEXT.md`,
   `ROUTER.md`, or `STAGE.md`.
+
+## Sources
+
+- `../origin.md` - attribution path and applied adaptation posture.
+- `../../sources/SOURCES.md` - source posture and public references.
