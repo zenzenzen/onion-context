@@ -7,6 +7,9 @@ folder-based orchestration, context architecture, or the `icm` Codex skill.
 
 | Task | Read |
 | --- | --- |
+| Understand where the idea came from | `docs/origin.md`, then `sources/SOURCES.md` |
+| Apply the pattern to setup, refactoring, or organization | `docs/applying-onion-context.md`, then `docs/quality-frame.md` |
+| Add provenance to a promoted artifact | `docs/provenance.md` |
 | Understand the paper-backed frame | `docs/findings/icm-paper-findings.md` |
 | Design or review an ICM workspace | `docs/quality-frame.md` |
 | Choose file naming conventions | `docs/options.md`, then `docs/adr/0001-codex-local-icm-naming.md` |
@@ -24,3 +27,8 @@ Onion Context uses Codex-local ICM naming:
 
 The reusable `icm` skill remains dual-mode so it can operate in paper-native
 ICM repositories without rewriting their conventions.
+
+## Sources
+
+- `docs/origin.md` - source path and attribution.
+- `docs/options.md` - naming decision that drives the routes above.

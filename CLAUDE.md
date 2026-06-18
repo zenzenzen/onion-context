@@ -24,9 +24,12 @@ question.
 1. Read this file.
 2. Read `CONTEXT.md` for project language.
 3. Read `ROUTER.md` to choose the right project docs.
-4. Read `docs/findings/icm-paper-findings.md` when reasoning from the paper.
-5. Read `docs/quality-frame.md` when designing or reviewing an ICM workspace.
-6. Read `stages/README.md` when changing the project or installed skill.
+4. Read `docs/origin.md` when explaining attribution or the idea path.
+5. Read `docs/applying-onion-context.md` when applying the pattern to setup,
+   refactoring, or organization.
+6. Read `docs/findings/icm-paper-findings.md` when reasoning from the paper.
+7. Read `docs/quality-frame.md` when designing or reviewing an ICM workspace.
+8. Read `stages/README.md` when changing the project or installed skill.
 
 ## Naming Convention
 
@@ -51,6 +54,13 @@ The accepted decision is recorded in
 - Separate reference context from working artifacts in every design.
 - Prefer small stage contracts with explicit inputs, outputs, exclusions, and
   verification checks.
+- Add `Sources` sections to promoted artifacts.
 - Preserve human review gates between stages.
 - Do not claim ICM replaces frameworks for real-time, concurrent, high-scale, or
   deeply automated branching systems.
+
+## Sources
+
+- `docs/origin.md` - attribution and adaptation posture.
+- `docs/applying-onion-context.md` - target uses for setup, refactoring, and
+  organization.

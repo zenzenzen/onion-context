@@ -14,3 +14,9 @@ when a repository treats `CONTEXT.md` as a glossary.
 - Codex-local ICM: preserves glossary discipline, but requires translation from
   paper-native examples.
 - Dual-mode skill: portable across both conventions, but adds a detection branch.
+
+## Sources
+
+- `../options.md` - naming options and recommendation.
+- User confirmation - accepted Codex-local naming for Onion Context and
+  dual-mode behavior for the reusable skill.

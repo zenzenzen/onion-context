@@ -31,7 +31,8 @@ agree.
 3. Check that installed and repo-local skill files match.
 4. Check for accidental non-ASCII in the Onion Context project and installed
    skill files.
-5. Write a short validation report.
+5. Check promoted docs for `## Sources` sections.
+6. Write a short validation report.
 
 ## Outputs
 
@@ -45,6 +46,7 @@ agree.
 - `SKILL.md` stays under 100 lines.
 - Repo-local and installed skill files match.
 - No stale "undecided" naming language remains.
+- Promoted docs include lightweight source trails.
 - Validation report names any residual risk.
 
 ## Review Gate

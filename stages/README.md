@@ -17,3 +17,9 @@ context structure that the `icm` skill recommends.
 Drafts and run-specific notes go in a stage `output/` folder. Once reviewed,
 durable artifacts are promoted into `docs/`, `CONTEXT.md`, `ROUTER.md`, or the
 installed skill directory.
+
+## Sources
+
+- `../docs/applying-onion-context.md` - staged setup, refactoring, and
+  organization workflow.
+- `../docs/quality-frame.md` - stage quality requirements.

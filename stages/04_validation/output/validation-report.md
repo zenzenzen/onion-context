@@ -15,6 +15,8 @@ Checked:
 - Installed skill files and repo-local skill mirror match.
 - Public-safety scan found no obvious secrets or local absolute paths in the
   project.
+- Promoted markdown docs include `## Sources` source trails.
+- Origin, application, and provenance docs were added for the first PR.
 - Remaining `CONTEXT.md` plus stage-contract mentions are explanatory references
   to paper-native or dual-mode behavior, not stale local instructions.
 
@@ -23,8 +25,16 @@ Evidence:
 - Stage contracts found: 4.
 - `SKILL.md` line count: 63.
 - `REFERENCE.md` line count: 65.
+- Markdown files found: 23.
 
 Residual risk:
 
 - Stage outputs mostly point to already-promoted docs. Future fresh runs should
   draft in `output/` first, then promote after review.
+
+## Sources
+
+- `../../../docs/origin.md` - attribution and origin story.
+- `../../../docs/applying-onion-context.md` - applied use for setup,
+  refactoring, and organization.
+- `../../../docs/provenance.md` - promoted artifact source-trail convention.
