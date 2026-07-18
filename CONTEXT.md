@@ -74,3 +74,11 @@ A lightweight project structure between raw documentation and a full
 orchestration framework, used to make setup, refactoring, and organization more
 navigable for agents.
 _Avoid_: Framework, prompt folder
+
+## Sources
+
+- `docs/findings/icm-paper-findings.md` - paper-backed project terms.
+- `docs/options.md` - Onion naming decision that reserves `CONTEXT.md` for
+  glossary language.
+- `docs/applying-onion-context.md` - applied setup, refactoring, and
+  organization vocabulary.
