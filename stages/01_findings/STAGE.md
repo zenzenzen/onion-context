@@ -8,10 +8,10 @@ Extract the source-backed ICM frame from the local summary and white paper.
 
 | Layer | Path | Required? | Use |
 | --- | --- | --- | --- |
-| 4 | `../../sources/SOURCES.md` | required | Source posture and source availability |
+| 3 | `../../sources/SOURCES.md` | required | Source posture and source availability |
 | 4 | local user-supplied ICM summary | optional | Immediate summarized context from the user |
 | 4 | local ICM white paper PDF or extracted text | optional | Primary white-paper source |
-| 3 | `../../CONTEXT.md` | required | Onion Context project language |
+| 1 | `../../CONTEXT.md` | required | Onion Context project language |
 
 ## Do Not Load
 
@@ -48,3 +48,8 @@ Human reviews the findings before conventions are updated.
 - forward: `02_conventions`
 - revisit: source extraction if a claim seems unsupported
 - abort: preserve current output and write a resume note
+
+## Sources
+
+- `../../sources/SOURCES.md` - source availability and attribution posture.
+- Local user-supplied ICM summary and paper text when present.

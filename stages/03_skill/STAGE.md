@@ -10,8 +10,8 @@ conventions.
 | Layer | Path | Required? | Use |
 | --- | --- | --- | --- |
 | 4 | `../02_conventions/output/` | optional | Latest convention draft when running a fresh pass |
-| 4 | `../../docs/options.md` | required | Accepted naming and convention decision |
-| 4 | `../../docs/findings/icm-paper-findings.md` | required | Paper-backed skill implications |
+| 3 | `../../docs/options.md` | required | Accepted naming and convention decision |
+| 3 | `../../docs/findings/icm-paper-findings.md` | required | Paper-backed skill implications |
 | 3 | `~/.codex/skills/write-a-skill/SKILL.md` | required | Skill structure requirements |
 | 3 | `../../docs/quality-frame.md` | required | Quality checks and stage template |
 
@@ -25,7 +25,7 @@ conventions.
 
 1. Keep `SKILL.md` concise enough to load quickly.
 2. Put expanded checks and templates in `REFERENCE.md`.
-3. Preserve dual-mode naming detection in the skill.
+3. Preserve paper-native readability as an explicit compatibility path.
 4. Keep third-party repos non-authoritative.
 
 ## Outputs
@@ -55,3 +55,9 @@ Human reviews the skill behavior before the validation stage closes the pass.
 - forward: `04_validation`
 - revisit: `02_conventions` if naming or skill scope is unclear
 - abort: preserve current output and write a resume note
+
+## Sources
+
+- `../../docs/options.md` - accepted naming decision and compatibility posture.
+- `../../docs/quality-frame.md` - quality checks and stage template.
+- `~/.codex/skills/write-a-skill/SKILL.md` - skill structure requirements.

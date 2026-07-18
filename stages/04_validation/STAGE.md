@@ -10,13 +10,13 @@ agree.
 | Layer | Path | Required? | Use |
 | --- | --- | --- | --- |
 | 4 | `../03_skill/output/` | optional | Latest skill change notes when running a fresh pass |
-| 4 | `~/.codex/skills/icm/SKILL.md` | required | Installed skill behavior |
-| 4 | `~/.codex/skills/icm/REFERENCE.md` | required | Installed reference checks |
-| 4 | `../../skill/icm/SKILL.md` | required | Repo-local skill mirror |
-| 4 | `../../skill/icm/REFERENCE.md` | required | Repo-local reference mirror |
+| 3 | `~/.codex/skills/icm/SKILL.md` | required | Installed skill behavior |
+| 3 | `~/.codex/skills/icm/REFERENCE.md` | required | Installed reference checks |
+| 3 | `../../skill/icm/SKILL.md` | required | Repo-local skill mirror |
+| 3 | `../../skill/icm/REFERENCE.md` | required | Repo-local reference mirror |
 | 3 | `../../docs/quality-frame.md` | required | Quality bar |
-| 3 | `../../ROUTER.md` | required | Routing surface |
-| 3 | `../../CONTEXT.md` | required | Glossary terms |
+| 1 | `../../ROUTER.md` | required | Routing surface |
+| 1 | `../../CONTEXT.md` | required | Glossary terms |
 
 ## Do Not Load
 
@@ -58,3 +58,9 @@ Human reviews the validation report before treating the pass as complete.
 - forward: pass complete
 - revisit: relevant earlier stage if a check fails
 - abort: preserve current output and write a resume note
+
+## Sources
+
+- `../../skill/icm/` - canonical skill package.
+- `~/.codex/skills/icm/` - installed skill package.
+- `../../docs/quality-frame.md` - validation criteria.

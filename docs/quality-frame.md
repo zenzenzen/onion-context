@@ -36,8 +36,9 @@ source files, and avoid whole-repository context loading.
 
 ## Stage Contract Template
 
-Use this shape for stage contracts, whether the file is called `CONTEXT.md`,
-`STAGE.md`, or another repo-specific name.
+Use this shape for Onion stage contracts. New workspaces call the file
+`STAGE.md`; paper-native stage `CONTEXT.md` files are compatibility material and
+should be converted only through an explicit migration.
 
 ```md
 # Stage: {Name}
@@ -74,6 +75,9 @@ Use this shape for stage contracts, whether the file is called `CONTEXT.md`,
 - forward: `{next_stage}`
 - revisit: `{prior_stage_if_inputs_need_revision}`
 - abort: preserve current output and write a resume note.
+
+## Sources
+- {Source documents, prior artifacts, or commands this contract depends on.}
 ```
 
 ## Minimum Viable Workspace
@@ -86,6 +90,7 @@ A minimal ICM workspace needs:
 - Separate `references/` and `output/` areas.
 - A provenance convention in outputs.
 - A review gate between stages.
+- `## Sources` sections in promoted artifacts and stage contracts.
 
 Anything less is probably just a prompt folder, not an ICM workspace.
 

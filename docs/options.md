@@ -3,8 +3,11 @@
 This file captures the naming decision behind Onion Context and the reusable
 `icm` skill.
 
-Accepted decision: **Option B for `onion-context`** and **Option C for the
-installed `icm` skill**. See `docs/adr/0001-codex-local-icm-naming.md`.
+Accepted decision: **Option B for new Onion Context workspaces**. The installed
+`icm` skill keeps explicit paper-native compatibility so existing projects
+remain readable, but migration to Onion naming is a requested change, not a
+second first-class operating mode. See
+`docs/adr/0001-codex-local-icm-naming.md`.
 
 ## Option A: Paper-Native ICM
 
@@ -58,37 +61,40 @@ Cons:
 - Diverges from paper-native ICM examples.
 - Requires the skill to translate between ICM literature and local convention.
 
-## Option C: Dual-Mode Skill
+## Option C: Compatibility/Migration Skill
 
-Make the skill detect the repository's convention:
+Make the skill detect the repository's convention only for compatibility:
 
-- If the repo already uses `CONTEXT.md` as stage contracts, follow it.
-- If the repo uses `CONTEXT.md` as a glossary, create `ROUTER.md` and `STAGE.md`.
-- If no convention exists, ask once or default to Codex-local naming.
+- If a repo already uses `CONTEXT.md` as stage contracts, read it without
+  rewriting.
+- If a repo uses `CONTEXT.md` as a glossary, create `ROUTER.md` and `STAGE.md`.
+- If no convention exists, default to Onion naming.
+- If the user asks to migrate, convert stage `CONTEXT.md` files to `STAGE.md`
+  while preserving behavior, gates, provenance, and sources.
 
 Pros:
 
-- Portable across paper-native examples and local Codex projects.
-- Lets existing repos keep their conventions.
-- Best fit for a reusable `icm` skill.
+- Existing paper-native projects remain usable.
+- New workspaces stay aligned with Onion naming.
+- Migration is explicit and reviewable.
 
 Cons:
 
-- Adds one decision branch to the skill.
-- Slightly less pure than a single canonical convention.
+- Requires old examples to be labeled as compatibility or historical material.
+- Requires migration checks so `CONTEXT.md` does not remain a default stage name.
 
 ## Decision
 
-Use **Option B for `onion-context`** and **Option C for the installed `icm`
-skill**, with Codex-local naming as the default when a repo already treats
-`CONTEXT.md` as glossary language.
+Use **Option B for `onion-context` and all new Onion Context workspaces**. The
+installed `icm` skill reads paper-native workspaces as compatibility material and
+documents an explicit migration path to Onion naming.
 
-This recommendation keeps domain language clean while still allowing the skill
-to operate in paper-native workspaces.
+This keeps domain language clean while allowing older paper-native workspaces to
+remain readable until a user requests migration.
 
 ## Sources
 
 - `docs/findings/icm-paper-findings.md` - paper-native naming and local conflict.
 - `docs/adr/0001-codex-local-icm-naming.md` - accepted naming decision.
-- User confirmation - `onion-context` uses Codex-local naming while the skill
-  remains dual-mode.
+- User confirmation - Onion naming is canonical and paper-native ICM remains a
+  compatibility/migration path.

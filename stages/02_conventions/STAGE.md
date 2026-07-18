@@ -9,8 +9,8 @@ Resolve local ICM file naming, project language, and workspace structure.
 | Layer | Path | Required? | Use |
 | --- | --- | --- | --- |
 | 4 | `../01_findings/output/` | optional | Latest findings draft when running a fresh pass |
-| 4 | `../../docs/findings/icm-paper-findings.md` | required | Accepted paper-backed findings |
-| 3 | `../../CONTEXT.md` | required | Existing glossary language |
+| 3 | `../../docs/findings/icm-paper-findings.md` | required | Accepted paper-backed findings |
+| 1 | `../../CONTEXT.md` | required | Existing glossary language |
 | 3 | `~/.codex/skills/grill-with-docs/CONTEXT-FORMAT.md` | required | Local glossary convention |
 | 3 | `~/.codex/skills/grill-with-docs/ADR-FORMAT.md` | required | ADR threshold and format |
 
@@ -53,3 +53,9 @@ Human confirms naming and convention changes before skill updates.
 - forward: `03_skill`
 - revisit: `01_findings` if a convention lacks source support
 - abort: preserve current output and write a resume note
+
+## Sources
+
+- `../../docs/findings/icm-paper-findings.md` - paper-backed naming conflict.
+- `~/.codex/skills/grill-with-docs/CONTEXT-FORMAT.md` - local glossary rule.
+- `~/.codex/skills/grill-with-docs/ADR-FORMAT.md` - ADR convention.

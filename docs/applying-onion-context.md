@@ -24,13 +24,13 @@ automated branching.
 
 For a fresh project, add:
 
-1. `CLAUDE.md` or `AGENTS.md` for identity and repo-wide working rules.
+1. `AGENTS.md` or `CLAUDE.md` for identity and repo-wide working rules.
 2. `CONTEXT.md` for glossary language only.
 3. `ROUTER.md` for task-to-document routing.
 4. `docs/adr/` for durable, tradeoff-driven decisions.
 5. `stages/` with one `STAGE.md` per workflow pass.
 6. `references/` folders for stable constraints.
-7. `output/` folders for run-specific handoff artifacts.
+7. `output/` folders or other Layer 4 paths for run-specific handoff artifacts.
 
 The goal is not more documentation for its own sake. The goal is a path map that
 lets an agent load exact files instead of broad folders.
@@ -75,7 +75,7 @@ exists and propose the new structure before changing files.
 
 Low-token routing means:
 
-- Start with `CLAUDE.md` or `AGENTS.md`.
+- Start with `AGENTS.md` or `CLAUDE.md`.
 - Read `CONTEXT.md` only for language.
 - Read `ROUTER.md` to choose the smallest relevant path.
 - Read the stage `STAGE.md`.
@@ -99,6 +99,14 @@ For an existing repo, start with this small pass:
 
 That is enough to reduce token waste without turning documentation into a second
 product.
+
+## Paper-Native Migration
+
+Older ICM examples may use root or stage `CONTEXT.md` files for routing and
+stage contracts. Treat those as compatibility material. For Onion Context,
+migrate only when asked: keep glossary terms in `CONTEXT.md`, move routes to
+`ROUTER.md`, rename each stage contract to `STAGE.md`, preserve behavior and
+review gates, and keep Layer 3 references separate from Layer 4 run artifacts.
 
 ## Sources
 

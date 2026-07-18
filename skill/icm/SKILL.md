@@ -1,21 +1,22 @@
 ---
 name: icm
-description: Build and operate low-token Interpretable Context Methodology workspaces that use folder structure, routing files, layered context loading, stage contracts, review gates, and provenance instead of code-level orchestration. Use when the user mentions ICM, onion-context, context architecture, folder-based orchestration, staged agent workflows, project setup, refactoring, organization, or saving tokens by adding navigable context.
+description: Build and operate low-token Interpretable Context Methodology (ICM) and Onion Context workspaces for staged workflows, project setup, refactoring, organization, and selective context routing. Use when the user mentions ICM, Onion Context, context architecture, folder-based orchestration, staged agent workflows, stage contracts, project refactoring or organization, or saving tokens with low-token routing.
 ---
 
 # ICM
 
-Use this skill to design, scaffold, or review folder-orchestrated AI workflows.
-It is especially useful as a middle layer for project setup, refactoring, and
-organization when agents need the right context without loading the whole repo.
+Use this skill to design, scaffold, migrate, or review folder-orchestrated AI
+workflows. ICM is a middle layer for project setup, refactoring, and
+organization when agents need exact context without loading the whole repo.
 
 ## Source Posture
 
 - Prefer local `onion-context` docs and the ICM white paper when available.
 - Treat third-party ICM GitHub repos as non-authoritative examples.
-- Do not claim ICM replaces frameworks for every workflow.
+- Do not claim ICM replaces frameworks, services, queues, or real-time agent
+  systems.
 
-## Quick Fit Check
+## Fit Boundary
 
 Use ICM only when the workflow is:
 
@@ -23,41 +24,47 @@ Use ICM only when the workflow is:
 2. Reviewable: a human should inspect or edit intermediate output.
 3. Repeatable: the same pipeline will run again with new inputs.
 
-Avoid ICM for real-time agent collaboration, high-concurrency services, or
-complex automated branching.
+Avoid ICM for real-time agent collaboration, high-concurrency services, complex
+automated branching, or deployed systems whose value is mostly an API or queue.
+
+## Canonical Onion Naming
+
+- Layer 0 identity: prefer `AGENTS.md` or `CLAUDE.md`.
+- Layer 1 language and routing: keep `CONTEXT.md` glossary-only, use
+  `ROUTER.md` for task routing, and use optional `README.md` only as a short map.
+- Layer 2 stages: use `stages/<nn_name>/STAGE.md`.
+- Layer 3 references: stable references, schemas, policies, and shared context.
+- Layer 4 artifacts: inputs, drafts, outputs, logs, snapshots, and run-specific
+  working directories.
+
+New workspaces use Onion naming. Existing paper-native workspaces that already
+use stage `CONTEXT.md` remain readable, but treat them as compatibility inputs:
+do not rewrite user projects without an explicit migration request.
 
 ## Workflow
 
-1. Inspect local conventions: `CLAUDE.md`, `AGENTS.md`, `CONTEXT.md`,
-   `CONTEXT-MAP.md`, `docs/adr/`, and existing stage folders.
-2. Choose naming mode:
-   - Paper-native: use `CONTEXT.md` for routing and stage contracts when the
-     repo already follows that convention.
-   - Codex-local: keep `CONTEXT.md` as glossary; use `ROUTER.md` for routing
-     and `STAGE.md` for stage contracts.
+1. Inspect local conventions: `AGENTS.md`, `CLAUDE.md`, `CONTEXT.md`,
+   `ROUTER.md`, `README.md`, `docs/adr/`, and existing stage folders.
+2. Route through the shortest map: identity file -> `CONTEXT.md` -> `ROUTER.md`
+   -> the active `STAGE.md`.
 3. Map the workflow into stages with one job per stage.
-4. Separate Layer 3 reference context from Layer 4 working artifacts.
-5. Write stage contracts with inputs, exclusions, process, outputs,
-   verification, review gate, and transitions.
-6. Add provenance expectations to stage outputs.
-7. Add low-token routing surfaces so agents can find exact files instead of
-   scanning broad folders.
+4. Write every `STAGE.md` with `Purpose`, `Inputs`, `Do Not Load`, `Process`,
+   `Outputs`, `Verify`, `Review Gate`, `Transitions`, and `Sources`.
+5. Separate Layer 3 reference context from Layer 4 working artifacts; never
+   describe run output as stable reference material.
+6. Require provenance in promoted outputs and handoffs.
+7. Prefer short maps, selective loading, and explicit `Do Not Load` boundaries
+   over large always-on instruction files.
 8. Use scripts for deterministic mechanical work; use agents for semantic
    transformation and judgment.
-9. Review with the user before locking durable conventions or ADRs.
-
-## Layer Model
-
-- Layer 0: identity file (`CLAUDE.md`, `AGENTS.md`, or equivalent).
-- Layer 1: routing surface.
-- Layer 2: stage contract.
-- Layer 3: reference context, stable across runs.
-- Layer 4: working artifacts, unique to a run.
+9. Add optional native nested instruction files, generated hierarchical maps, or
+   symbol-level repository maps only when they are short and route to smaller
+   context.
 
 No stage should load the whole repository by default.
 
-## Quality Frame
+## Reference
 
-Use `REFERENCE.md` for the full quality frame and stage contract template. The
-minimum bar is scoped context, explicit handoffs, human review gates, and
-traceable outputs.
+Use `REFERENCE.md` for the full Onion Context quality frame, canonical
+directory template, paper-native migration rules, tool compatibility notes, and
+failure-mode checklist.

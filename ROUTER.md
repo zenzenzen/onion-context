@@ -25,8 +25,10 @@ Onion Context uses Codex-local ICM naming:
 - `ROUTER.md` is the routing surface.
 - `STAGE.md` is the stage contract inside a stage folder.
 
-The reusable `icm` skill remains dual-mode so it can operate in paper-native
-ICM repositories without rewriting their conventions.
+The reusable `icm` skill keeps paper-native ICM repositories readable without
+rewriting their conventions. New workspaces use Onion naming by default.
+Paper-native stage `CONTEXT.md` files are compatibility input and should move to
+`STAGE.md` only through an explicit migration request.
 
 ## Sources
 
