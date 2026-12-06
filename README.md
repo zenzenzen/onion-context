@@ -1,5 +1,7 @@
 # Onion Context
 
+![Onion Context: Organize project context so coding agents can find it.](.github/branding/banner.jpg)
+
 Onion Context is the working project for turning Interpretable Context Methodology
 into a practical Codex skill, quality frame, and workspace convention.
 
